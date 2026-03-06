@@ -1,73 +1,66 @@
-# React + TypeScript + Vite
+# 📝 Todo App – Modern React Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-Styled-38B2AC?style=for-the-badge&logo=tailwind-css)
+![Vite](https://img.shields.io/badge/Vite-Next--Gen-646CFF?style=for-the-badge&logo=vite)
 
-Currently, two official plugins are available:
+---
+<img width="954" height="938" alt="image" src="https://github.com/user-attachments/assets/d802fe42-e325-4772-9b2b-055bc7a283ff" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## 📌 About The Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A modern, responsive Todo application built with **React, TypeScript, and TailwindCSS** featuring:
 
-## Expanding the ESLint configuration
+✅ Add, Delete & Toggle Tasks  
+✅ Filter Tasks (All / Active / Completed)  
+✅ Dark / Light Mode  
+✅ LocalStorage Persistence  
+✅ Fully Responsive UI  
+✅ Clean & Scalable Architecture  
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Built as a portfolio project to demonstrate frontend development skills.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🖥️ Project Preview
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+📱 Mobile View  
+![Mobile Preview](./screenshots/mobile.png)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+💻 Desktop View  
+![Desktop Preview](./screenshots/desktop.png)
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+> Add your own screenshots inside a `/screenshots` folder for best presentation.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+## ⚙️ Tech Stack
+
+- ⚛ React 18  
+- 🔷 TypeScript  
+- 🎨 Tailwind CSS  
+- ⚡ Vite  
+- 🎭 Lucide Icons  
+
+---
+
+## 🚀 Installation & Setup
+
+### Clone the repository
+
+```bash
+
+Install dependencies
+npm install
+Run the development server
+npm run dev
+
+Open:
+👉 http://localhost:5173
+
+🏗 Build for Production
+npm run build
+git clone https://github.com/your-username/todo-app.git
+cd todo-app
