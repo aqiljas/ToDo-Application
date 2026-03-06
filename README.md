@@ -27,10 +27,12 @@ Built as a portfolio project to demonstrate frontend development skills.
 ## 🖥️ Project Preview
 
 📱 Mobile View  
-![Mobile Preview](./screenshots/mobile.png)
+<img width="397" height="564" alt="image" src="https://github.com/user-attachments/assets/2677bd6f-9bc3-4fe2-a6d1-a57634a53783" />
+
 
 💻 Desktop View  
-![Desktop Preview](./screenshots/desktop.png)
+<img width="946" height="592" alt="image" src="https://github.com/user-attachments/assets/3c0b718a-c2c0-4c14-9a70-1e61df74c460" />
+
 
 > Add your own screenshots inside a `/screenshots` folder for best presentation.
 
